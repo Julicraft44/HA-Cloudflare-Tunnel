@@ -1,3 +1,7 @@
+## 1.0.9
+
+- Update cloudflared to 2026.12.0
+
 ## 1.0.8
 
 - Update cloudflared to 2026.11.2
